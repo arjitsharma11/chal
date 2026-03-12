@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arjit Sharma | Full Achievement Portfolio</title>
+    <style>
+        :root {
+            --bg: #0d1117;
+            --card: #161b22;
+            --accent: #58a6ff;
+            --gold: #ffd700;
+            --silver: #c0c0c0;
+            --bronze: #cd7f32;
+            --text: #c9d1d9;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        
+        body { background: var(--bg); color: var(--text); overflow-x: hidden; line-height: 1.6; }
+
+        /* Navbar */
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 20px 10%; background: rgba(13, 17, 23, 0.9);
+            position: sticky; top: 0; z-index: 1000; border-bottom: 1px solid #30363d;
+        }
+        .nav-links { display: flex; list-style: none; gap: 20px; }
+        .nav-links a { color: var(--text); text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+        .nav-links a:hover { color: var(--accent); }
+
+        /* Hero */
+        .hero { height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: radial-gradient(circle, #1c2128 0%, #0d1117 100%); }
+        .hero h1 { font-size: 3.5rem; color: #fff; margin-bottom: 10px; }
+
+        /* Detailed Windows (Sections) */
+        .window { padding: 80px 10%; border-bottom: 1px solid #30363d; }
+        .window-title { font-size: 2.5rem; color: var(--accent); margin-bottom: 30px; display: flex; align-items: center; gap: 15px; }
+        
+        .grid-detail { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        
+        .detail-card { background: var(--card); padding: 40px; border-radius: 15px; border: 1px solid #30363d; transition: 0.3s; }
+        .detail-card:hover { border-color: var(--accent); transform: translateY(-5px); }
+
+        .detail-card h3 { color: #fff; margin-bottom: 15px; font-size: 1.5rem; }
+        .detail-card ul { margin-left: 20px; color: #8b949e; }
+        .detail-card li { margin-bottom: 10px; }
+
+        /* Medals & Pills */
+        .badge { display: inline-block; padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; margin-top: 10px; }
+        .gold-b { background: rgba(255, 215, 0, 0.15); color: var(--gold); }
+        .silver-b { background: rgba(192, 192, 192, 0.15); color: var(--silver); }
+        .bronze-b { background: rgba(205, 127, 50, 0.15); color: var(--bronze); }
+
+        .pill-box { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+        .pill { background: #21262d; padding: 8px 18px; border-radius: 50px; border: 1px solid #30363d; font-size: 0.85rem; }
+
+        footer { text-align: center; padding: 50px; color: #484f58; }
+
+        /* Smooth Scroll */
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div style="font-size: 1.4rem; font-weight: 800; color: #fff;">ARJIT SHARMA</div>
+        <ul class="nav-links">
+            <li><a href="#academics">Academics</a></li>
+            <li><a href="#sports">Sports</a></li>
+            <li><a href="#leadership">Leadership</a></li>
+            <li><a href="#tech">Tech</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h1>Arjit Sharma</h1>
+        <p style="font-size: 1.2rem; color: #8b949e;">The Multi-Faceted Developer & Athlete</p>
+    </section>
+
+    <section class="window" id="academics">
+        <h2 class="window-title">🎓 Academic Records</h2>
+        <div class="grid-detail">
+            <div class="detail-card">
+                <h3>CBSE Board Excellence</h3>
+                <ul>
+                    <li><strong>97.4% Aggregate</strong> in Class 10th Boards.</li>
+                    <li><strong>100/100 in Social Studies (SST)</strong> - Perfect Score.</li>
+                    <li>Awarded 2 Gold Medals for Academic Distinction.</li>
+                </ul>
+                <span class="badge gold-b">Double Gold Medalist</span>
+            </div>
+            <div class="detail-card">
+                <h3>Consistent Topper</h3>
+                <ul>
+                    <li>1st Rank in Class 8th (Principal's Award).</li>
+                    <li>1st Rank in Class 9th (Principal's Award).</li>
+                    <li>Recognition for 2 consecutive years of excellence.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="window" id="sports">
+        <h2 class="window-title">🏅 Sports & Athletics</h2>
+        <div class="grid-detail">
+            <div class="detail-card">
+                <h3>Football & Tennis</h3>
+                <p>High-level expertise in multiple field sports.</p>
+                <ul>
+                    <li><strong>CBSE Clusters:</strong> Represented school in national-level clusters.</li>
+                    <li><strong>Football Gold:</strong> Won 1st place in regional tournament.</li>
+                    <li><strong>Hi-Tech College:</strong> Silver Medalist in Football Championship.</li>
+                    <li>Lawn Tennis: Advanced skill set and tournament experience.</li>
+                </ul>
+                <div class="badge gold-b">Gold Medalist</div>
+                <div class="badge silver-b">Silver Medalist</div>
+            </div>
+            <div class="detail-card">
+                <h3>Track, Field & Skills</h3>
+                <ul>
+                    <li><strong>Bronze Medal:</strong> Discuss Throw.</li>
+                    <li><strong>Bronze Medal:</strong> 100m/200m Race.</li>
+                    <li><strong>Proficiency:</strong> Cricket & Basketball (Very Good Scale).</li>
+                </ul>
+                <div class="badge bronze-b">Double Bronze</div>
+                <div class="pill-box">
+                    <span class="pill">Football</span> <span class="pill">Lawn Tennis</span> 
+                    <span class="pill">Basketball</span> <span class="pill">Cricket</span>
+                </div>
+            </div>
+        </div>
+    </<section class="window" id="leadership">
+        <h2 class="window-title">👔 Leadership & Influence</h2>
+        <div class="grid-detail">
+            <div class="detail-card">
+                <h3>School Authority Roles</h3>
+                <p style="color: var(--accent); font-weight: bold; margin-bottom: 10px;">Vice Head Boy & House Captain</p>
+                <ul>
+                    <li>Managed a student body of 1000+ students, ensuring discipline and coordination.</li>
+                    <li>Organized major school events, including Annual Days and Sports Meets.</li>
+                    <li>Acted as a bridge between the school administration (Principal) and students.</li>
+                    <li>Led the House to victory in multiple inter-house cultural and sports competitions.</li>
+                </ul>
+            </div>
+            <div class="detail-card">
+                <h3>Digital Content Creation</h3>
+                <p style="color: var(--accent); font-weight: bold; margin-bottom: 10px;">YouTube Success (4K+ Subscribers)</p>
+                <ul>
+                    <li>Built a successful community from scratch, reaching 4,000 subscribers in just 5 months.</li>
+                    <li>Mastered the YouTube algorithm, SEO, and audience retention strategies.</li>
+                    <li>Expertise in video editing and digital storytelling.</li>
+                    <li>Consistent content delivery and community management.</li>
+                </ul>
+                <div class="badge gold-b">Silver Play Button Mindset</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="window" id="tech">
+        <h2 class="window-title">💻 Tech & AI Mastery</h2>
+        <div class="grid-detail">
+            <div class="detail-card">
+                <h3>AI-Driven Development</h3>
+                <ul>
+                    <li><strong>Web Dev:</strong> Expert in building responsive, high-speed websites (like this one) using AI optimization.</li>
+                    <li><strong>App Dev:</strong> Creating functional mobile and web apps with integrated AI logic.</li>
+                    <li><strong>Prompt Engineering:</strong> Mastering advanced LLM prompts to generate production-ready code.</li>
+                </ul>
+                <div class="pill-box">
+                    <span class="pill">HTML/CSS/JS</span>
+                    <span class="pill">Vercel</span>
+                    <span class="pill">GitHub</span>
+                </div>
+            </div>
+            <div class="detail-card">
+                <h3>Freelancing & Creative AI</h3>
+                <ul>
+                    <li><strong>Fiverr & Upwork:</strong> Providing AI solutions to global clients as a freelance developer.</li>
+                    <li><strong>AI Music Production:</strong> Creating high-fidelity songs and background scores using AI tools.</li>
+                    <li><strong>Asset Flipping:</strong> Experienced in managing and selling digital assets.</li>
+                </ul>
+                <div class="badge gold-b">Top Rated Seller Spirit</div>
+            </div>
+        </div>
+    </section>
